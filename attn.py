@@ -1,8 +1,8 @@
 from zk import ZK
 import requests
 
-zk = ZK('192.168.10.79', port=4370, timeout=5, password=2837)
-API_URL = "https://portal.hbdservices.com/api/attendance/sync"
+# zk = ZK('192.168.10.79', port=4370, timeout=5, password=2837)
+zk = ZK('192.168.10.170', port=4371)
 
 try:
     conn = zk.connect()
@@ -16,7 +16,7 @@ try:
             "event_time": str(log.timestamp)
         })
 
-    # print(data)
+    print(data)
 
     conn.disconnect()
 

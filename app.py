@@ -15,7 +15,7 @@ from datetime import datetime
 # Add / edit devices here. "password" is the ZK comm password (0 if none).
 DEVICES = [
     {"name": "Device 1", "ip": "192.168.10.79",  "port": 4370, "password": 2837},
-    {"name": "Device 2", "ip": "192.168.10.170", "port": 4370, "password": None},
+    {"name": "Device 2", "ip": "192.168.10.170", "port": 4371, "password": None},
 ]
 
 
