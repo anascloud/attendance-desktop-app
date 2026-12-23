@@ -2,7 +2,8 @@ from zk import ZK
 import requests
 
 # zk = ZK('192.168.10.79', port=4370, timeout=5, password=2837)
-zk = ZK('192.168.10.170', port=4371)
+zk = ZK('192.168.10.170', port=4370, timeout=5, password=12345)
+# zk = ZK('45.248.148.76', port=4371, timeout=5, password=12345)
 
 try:
     conn = zk.connect()
